@@ -1,0 +1,6 @@
+
+blank_issues_enabled: false
+contact_links:
+  - name: Report a Shelly security vulnerability
+    url: https://security.shelly.com/
+    about: Use the manufacturer's confidential reporting process.

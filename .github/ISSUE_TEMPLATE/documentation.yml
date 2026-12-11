@@ -1,0 +1,30 @@
+
+name: Documentation correction
+description: Report a factual, technical, or reference error
+title: "[Documentation] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include exploit payloads, undisclosed vulnerabilities,
+        private vendor correspondence, or sensitive reproduction details.
+  - type: input
+    id: document
+    attributes:
+      label: Affected document
+      placeholder: TECHNICAL_ANALYSIS.md
+    validations:
+      required: true
+  - type: textarea
+    id: concern
+    attributes:
+      label: Description of the issue
+      description: Explain the suspected error.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting public references
+      description: Provide public evidence where available.

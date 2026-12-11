@@ -1,0 +1,11 @@
+
+# Publication draft – not for GitHub
+PUBLICATION_DRAFT.md
+
+# macOS metadata
+.DS_Store
+__MACOSX/
+
+# Local temporary files
+*.swp
+*~
